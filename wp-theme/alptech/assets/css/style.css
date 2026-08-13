@@ -497,6 +497,48 @@ a { color: var(--primario-scuro); text-decoration: none; }
 }
 .avviso-form.visibile { display: block; }
 
+/* ---------- Contact Form 7 (sito WordPress) ---------- */
+
+.wpcf7-form-control-wrap { display: block; }
+
+.wpcf7-not-valid-tip {
+  display: block;
+  color: #c0392b;
+  font-size: 0.82rem;
+  margin-top: 0.3rem;
+}
+
+.wpcf7-response-output {
+  margin: 1rem 0 0 !important;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--bordi) !important;
+  font-size: 0.92rem;
+}
+
+.wpcf7 form.sent .wpcf7-response-output {
+  border-color: #27ae60 !important;
+  background: #eafaf1;
+  color: #1e8449;
+}
+
+.wpcf7 form.invalid .wpcf7-response-output,
+.wpcf7 form.failed .wpcf7-response-output,
+.wpcf7 form.aborted .wpcf7-response-output {
+  border-color: #c0392b !important;
+  background: #fdecea;
+  color: #a93226;
+}
+
+.wpcf7-list-item { margin: 0; }
+
+.wpcf7-acceptance input {
+  accent-color: var(--primario);
+  margin-right: 0.45rem;
+}
+
+.wpcf7-spinner { margin: 0 0 0 0.6rem; }
+
 .info-contatti h3 { font-size: 1.05rem; margin-bottom: 0.4rem; }
 .info-contatti .blocco { margin-bottom: 1.4rem; }
 .info-contatti p { color: var(--testo-secondario); font-size: 0.95rem; }

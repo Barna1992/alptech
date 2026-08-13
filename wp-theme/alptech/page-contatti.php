@@ -51,40 +51,7 @@
       <div class="container blocco-contatti">
 
         <div class="form-contatti">
-          <form novalidate>
-            <div class="campi-due">
-              <div class="campo">
-                <label for="nome">Nome</label>
-                <input type="text" id="nome" name="nome" autocomplete="given-name" required>
-              </div>
-              <div class="campo">
-                <label for="cognome">Cognome</label>
-                <input type="text" id="cognome" name="cognome" autocomplete="family-name" required>
-              </div>
-            </div>
-            <div class="campi-due">
-              <div class="campo">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email" autocomplete="email" required>
-              </div>
-              <div class="campo">
-                <label for="telefono">Telefono</label>
-                <input type="tel" id="telefono" name="telefono" autocomplete="tel">
-              </div>
-            </div>
-            <div class="campo">
-              <label for="messaggio">Cosa possiamo fare per te?</label>
-              <textarea id="messaggio" name="messaggio" required></textarea>
-            </div>
-            <label class="campo-privacy">
-              <input type="checkbox" name="privacy" required>
-              <span>Ho letto e accetto la <a href="<?php echo esc_url(home_url('/privacy/')); ?>">privacy policy</a>.</span>
-            </label>
-            <button type="submit" class="btn btn-pieno">Invia il tuo messaggio »</button>
-            <div class="avviso-form" role="status">
-              <strong>Anteprima:</strong> l'invio del modulo non è ancora attivo. Sarà abilitato con la pubblicazione del sito definitivo.
-            </div>
-          </form>
+          <?php echo do_shortcode('[contact-form-7 id="9b28595" title="Form contatti sito"]'); ?>
         </div>
 
         <div class="info-contatti">
