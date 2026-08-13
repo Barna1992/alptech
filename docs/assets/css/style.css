@@ -509,6 +509,9 @@ a { color: var(--primario-scuro); text-decoration: none; }
   margin-top: 0.8rem;
 }
 
+/* mappa della sede secondaria (su appuntamento): più compatta */
+.mappa-secondaria { height: 220px; }
+
 /* ---------- Testi legali ---------- */
 
 .testo-legale { max-width: 800px; }
