@@ -43,7 +43,7 @@
       <div class="container testo-legale">
         <h1>Cookie Policy di www.studioalptech.com</h1>
 
-        <p><em>Nota sull'anteprima: questa versione di anteprima del sito non utilizza cookie di profilazione né strumenti di tracciamento di prima o terza parte. È presente esclusivamente una mappa incorporata di OpenStreetMap nella pagina Contatti. Il testo che segue è predisposto per il sito definitivo e riflette gli strumenti che saranno attivati con la pubblicazione su WordPress.</em></p>
+        <p><em>Nota: al momento questo sito non utilizza cookie di profilazione né strumenti di tracciamento a fini statistici o di marketing. Sono presenti esclusivamente cookie tecnici necessari al funzionamento del sito e una mappa incorporata di OpenStreetMap nella pagina Contatti. Gli strumenti di terza parte elencati di seguito nelle sezioni Esperienza, Misurazione e Marketing potranno essere attivati in futuro: in tal caso verrà richiesto il consenso tramite l'apposito banner.</em></p>
 
         <p>Questo documento contiene informazioni in merito alle tecnologie che consentono a questa Applicazione di raggiungere gli scopi descritti di seguito. Tali tecnologie permettono al Titolare di raccogliere e salvare informazioni (per esempio tramite l'utilizzo di Cookie) o di utilizzare risorse (per esempio eseguendo uno script) sul dispositivo dell'Utente quando quest'ultimo interagisce con questa Applicazione.</p>
 
@@ -63,7 +63,7 @@
           <li><strong>Google Tag Manager (Google LLC)</strong> — servizio di gestione dei tag. Dati trattati: Dati di utilizzo e Strumenti di Tracciamento. Luogo del trattamento: Stati Uniti.</li>
           <li><strong>Google reCAPTCHA (Google LLC)</strong> — servizio di protezione dallo SPAM. Dati trattati: Dati di utilizzo e Strumenti di Tracciamento. Luogo del trattamento: Stati Uniti. Durata: sessione.</li>
           <li><strong>Cloudflare (Cloudflare, Inc.)</strong> — servizio di ottimizzazione e distribuzione del traffico che filtra tutto il traffico dell'Applicazione. Dati trattati: Strumenti di Tracciamento e varie tipologie di Dati secondo la privacy policy del servizio. Luogo del trattamento: Stati Uniti. Durata: 30 min.</li>
-          <li><strong>SiteGround Hosting (SiteGround Hosting Ltd.)</strong> — servizio di hosting. Dati trattati: Dati di utilizzo, Strumenti di Tracciamento e varie tipologie di Dati secondo la privacy policy del servizio. Luogo del trattamento: Regno Unito / Spagna.</li>
+          <li><strong>Aruba Hosting (Aruba S.p.A.)</strong> — servizio di hosting che ospita questa Applicazione. Dati trattati: Dati di utilizzo, Strumenti di Tracciamento e varie tipologie di Dati secondo la privacy policy del servizio. Luogo del trattamento: Italia.</li>
         </ul>
 
         <h3>Esperienza</h3>
