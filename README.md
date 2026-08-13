@@ -1,6 +1,6 @@
-# Studio AlpTech — sito vetrina (anteprima)
+# Studio Alptech — sito vetrina (anteprima)
 
-Anteprima statica del sito vetrina di Studio AlpTech (Sedico, BL), in attesa del porting su WordPress.
+Anteprima statica del sito vetrina di Studio Alptech (Sedico, BL), in attesa del porting su WordPress.
 
 - Il sito pubblicato vive in `docs/` (GitHub Pages, branch `main`).
 - HTML/CSS/JS vanilla, nessuna build: aprire `docs/index.html` o servire la cartella (`python3 -m http.server`).

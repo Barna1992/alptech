@@ -1,4 +1,4 @@
-// Studio AlpTech — interazioni di base
+// Studio Alptech — interazioni di base
 
 // Preloader: si nasconde a caricamento completato (min 500ms per far vedere l'animazione)
 window.addEventListener('load', function () {
